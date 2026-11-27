@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/dcdb11a3-77a3-4017-bde2-fc64417b5a5a
+
 # Model Maker
 
 Model Maker trains a small neural network on a CSV file and lets you compare configurations. Upload a dataset, choose the input columns and a numeric target, then set the learning rate, epochs, hidden layers, and neurons per layer.
